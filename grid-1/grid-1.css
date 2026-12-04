@@ -1,0 +1,49 @@
+* {
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: beige;
+    margin: 0;
+    padding: 0;
+}
+.container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 200px 200px 200px;
+}
+.blok{
+    width: 200px;
+    height: 200px;
+    border: 2px solid black;
+    padding: 0.5rem;
+}
+.b1{
+    background-color: red;
+}
+.b2{
+    background-color: yellow;
+}
+.b3{
+    background-color: blue;
+    color: azure;
+}
+.b4{
+    background-color: green;
+    color: white;
+}
+.b5{
+    background-color: lightcyan;
+}
+.b6{
+    background-color: brown;
+    color: white;
+}
+footer{
+    background-color: cyan;
+    text-align: center;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    margin-top: 10px;
+}

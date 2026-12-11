@@ -10,14 +10,17 @@ body{
 }
 .container{
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    grid-template-rows: 200px 200px 200px;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, 200px);
+    gap: 20px 50px;
 }
 .blok{
-    width: 200px;
-    height: 200px;
+    /*width: 200px;
+    height: 200px;*/
     border: 2px solid black;
     padding: 0.5rem;
+    border-radius: 10px;
+    margin: 20px;
 }
 .b1{
     background-color: red;

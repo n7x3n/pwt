@@ -2,19 +2,21 @@
     box-sizing: border-box;
 }
 
-body{
+body {
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     background-color: beige;
     margin: 0;
     padding: 0;
 }
-.container{
+
+.container {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    grid-template-rows: repeat(3, 200px);
+    grid-template-columns: 1fr 4fr 1fr;
+    grid-template-rows: repeat(4, auto);
     gap: 20px 50px;
 }
-.blok{
+
+.blok {
     /*width: 200px;
     height: 200px;*/
     border: 2px solid black;
@@ -22,28 +24,50 @@ body{
     border-radius: 10px;
     margin: 20px;
 }
-.b1{
+
+.b1 {
     background-color: red;
+    grid-column: 1/4;
+    grid-row: 1/2;
+    padding: 1em 1em 1em 0;
+    text-align: right;
 }
-.b2{
+
+.b2 {
     background-color: yellow;
+    grid-column: 1/4;
+    grid-row: 2/3;
+    height: 4em;
 }
-.b3{
+
+.b3 {
     background-color: blue;
     color: azure;
+    grid-column: 1/2;
+    grid-row: 3/4;
 }
-.b4{
+
+.b4 {
     background-color: green;
     color: white;
+    grid-column: 2/3;
+    grid-row: 3/4;
 }
-.b5{
+
+.b5 {
     background-color: lightcyan;
+    grid-column: 3/4;
+    grid-row: 3/4;
 }
-.b6{
+
+.b6 {
     background-color: brown;
     color: white;
+    grid-column: 1/4;
+    grid-row: 4;
 }
-footer{
+
+footer {
     background-color: cyan;
     text-align: center;
     padding-top: 15px;
